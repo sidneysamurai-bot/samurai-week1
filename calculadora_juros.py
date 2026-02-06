@@ -1,18 +1,21 @@
-# ===============================================================
+# ============================================
 # PROJECT: Interest Calculator
 # AUTHOR: Samurai Sidney Praia
 # DATE: February 5, 2026
 # PROGRAM: Samurai Software Engineer - Week 1
-# DESCRIPTION: Professional calculator for simple 
-#              and compound interest with validation
+# 
+# DESCRIPTION: 
+# Professional calculator for simple and compound 
+# interest with input validation and comparison.
 # 
 # FEATURES:
 # - Simple interest: J = C × i × t
 # - Compound interest: M = C × (1+i)^t
-# - Comparison mode
-# - Input validation
-# - Formatted output
-# ===============================================================
+# - Compare both methods side-by-side
+# - Validate user input
+# - Format currency output
+# - Interactive menu system
+# ============================================
 def juros_simples(capital, taxa, tempo):
     """
     Calcula juros simples
