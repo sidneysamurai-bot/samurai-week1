@@ -133,7 +133,7 @@ Aspiring Software Engineer | Python Developer
 Benguela, Angola 🇦🇴
 
 📧 sidneyinformacoes@gmail.com  
-💼 LinkedIn: [Your Profile]  
+💼 LinkedIn: www.linkedin.com/in/samurai-sidney-praia 
 🐙 GitHub: sidneysamurai_bot
 
 ---

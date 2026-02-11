@@ -1,4 +1,9 @@
-# Calculo do IMC (Índice de Massa Corporal)
+# ====================================================
+# FICHEIRO: calcular_imc.py
+# AUTOR: Samurai Sidney Praia
+# DATA: 8 Fevereiro 2026
+# DESCRIÇÃO: Calculo do IMC (Índice de Massa Corporal)
+# ====================================================
 print("\n=== Cálculo do IMC ===")
 peso = float(input("\nQual é o seu peso em Kg?: "))
 altura = float(input("Qual é a sua altura em metros?: "))
